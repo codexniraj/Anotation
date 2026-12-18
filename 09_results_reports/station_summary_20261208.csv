@@ -1,0 +1,9 @@
+station_id,mode,available_sec,working_sec,non_working_sec,unknown_sec,working_pct_of_known,completed_cycles,avg_cycle_sec
+station_1,motion_only_baseline,3600.0,3565.0,20.0,15.0,99.44,N/A (needs YOLO part model),N/A
+station_2,motion_only_baseline,3600.0,3130.0,455.0,15.0,87.31,N/A (needs YOLO part model),N/A
+station_3,motion_only_baseline,3600.0,3125.0,460.0,15.0,87.17,N/A (needs YOLO part model),N/A
+station_4,motion_only_baseline,3600.0,3075.0,510.0,15.0,85.77,N/A (needs YOLO part model),N/A
+station_5,motion_only_baseline,3600.0,1735.0,1850.0,15.0,48.4,N/A (needs YOLO part model),N/A
+station_6,motion_only_baseline,3600.0,1180.0,2405.0,15.0,32.91,N/A (needs YOLO part model),N/A
+station_7,motion_only_baseline,3600.0,3345.0,240.0,15.0,93.31,N/A (needs YOLO part model),N/A
+station_8,motion_only_baseline,3600.0,3585.0,0.0,15.0,100.0,N/A (needs YOLO part model),N/A

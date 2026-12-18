@@ -1,0 +1,43 @@
+{
+  "image": "20261208_Shift_A_station_1_150030.jpg",
+  "width": 344,
+  "height": 200,
+  "boxes": [
+    {
+      "cls": "part",
+      "x1": 122,
+      "y1": 32,
+      "x2": 258,
+      "y2": 162,
+      "trust": 1.0,
+      "source": "manual"
+    },
+    {
+      "cls": "h1",
+      "x1": 45,
+      "y1": 84,
+      "x2": 94,
+      "y2": 199,
+      "trust": 1.0,
+      "source": "manual"
+    },
+    {
+      "cls": "h2",
+      "x1": 164,
+      "y1": 92,
+      "x2": 267,
+      "y2": 199,
+      "trust": 1.0,
+      "source": "manual"
+    },
+    {
+      "cls": "hammer",
+      "x1": 266,
+      "y1": 152,
+      "x2": 320,
+      "y2": 170,
+      "trust": 1.0,
+      "source": "manual"
+    }
+  ]
+}

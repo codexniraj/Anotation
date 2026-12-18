@@ -1,0 +1,13 @@
+path: D:/DINEX_POC/models/yolo_poc2_dataset
+train: train/images
+val: val/images
+
+nc: 7
+names:
+  0: part
+  1: h1
+  2: h2
+  3: h3
+  4: welding
+  5: hammer
+  6: unsure

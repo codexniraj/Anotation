@@ -1,0 +1,52 @@
+{
+  "image": "20261208_Shift_A_station_1_150400.jpg",
+  "width": 344,
+  "height": 200,
+  "boxes": [
+    {
+      "cls": "part",
+      "x1": 122,
+      "y1": 32,
+      "x2": 255,
+      "y2": 160,
+      "trust": 1.0,
+      "source": "manual"
+    },
+    {
+      "cls": "h1",
+      "x1": 16,
+      "y1": 50,
+      "x2": 118,
+      "y2": 199,
+      "trust": 1.0,
+      "source": "manual"
+    },
+    {
+      "cls": "h2",
+      "x1": 97,
+      "y1": 0,
+      "x2": 190,
+      "y2": 46,
+      "trust": 0.7,
+      "source": "manual"
+    },
+    {
+      "cls": "welding",
+      "x1": 18,
+      "y1": 58,
+      "x2": 72,
+      "y2": 112,
+      "trust": 0.9,
+      "source": "manual"
+    },
+    {
+      "cls": "hammer",
+      "x1": 250,
+      "y1": 148,
+      "x2": 304,
+      "y2": 174,
+      "trust": 1.0,
+      "source": "manual"
+    }
+  ]
+}

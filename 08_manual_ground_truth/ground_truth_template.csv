@@ -1,0 +1,5 @@
+station_id,start_sec,end_sec,actual_state,notes
+station_1,0,180,WORKING,Replace with observed intervals while watching 30-120 min footage
+station_1,180,270,NON-WORKING,Material waiting / operator away >60s
+station_8,0,90,WORKING,Hoist lowering exhaust assembly
+station_8,90,300,NON-WORKING,Conveyor empty and idle

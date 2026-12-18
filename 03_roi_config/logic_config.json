@@ -1,0 +1,11 @@
+{
+  "idle_threshold_sec": 60.0,
+  "motion_threshold_pct_video": 1.3,
+  "motion_threshold_pct_5s_frames": 18.0,
+  "arc_flash_threshold_px": 1500,
+  "part_prob_threshold": 0.55,
+  "part_hysteresis_sec": 5.0,
+  "min_state_duration_sec": 5.0,
+  "sustained_resume_sec": 1.2,
+  "require_part_when_model_available": true
+}

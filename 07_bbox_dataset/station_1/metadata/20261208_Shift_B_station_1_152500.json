@@ -1,0 +1,16 @@
+{
+  "image": "20261208_Shift_B_station_1_152500.jpg",
+  "width": 344,
+  "height": 200,
+  "boxes": [
+    {
+      "cls": "h1",
+      "x1": 299,
+      "y1": 40,
+      "x2": 344,
+      "y2": 199,
+      "trust": 0.8,
+      "source": "manual"
+    }
+  ]
+}

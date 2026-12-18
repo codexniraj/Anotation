@@ -1,0 +1,3 @@
+station_id,overlap_sec,gt_working_pct,pred_working_pct,error_pct_points,frame_level_acc_pct,pred_unknown_sec,within_8pp_target
+station_1,270,66.67,100.0,33.33,66.67,0,False
+station_8,300,30.0,100.0,70.0,30.0,0,False
